@@ -1,0 +1,11 @@
+body{
+    background-image:url("https://images.pexels.com/photos/1857157/pexels-photo-1857157.jpeg") ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background :index linear-gradient(rgba)
+    background-color:red
+}
+img{
+    height: 400px;
+    width: 400px;
+}
